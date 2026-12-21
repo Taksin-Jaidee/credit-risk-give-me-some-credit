@@ -1,0 +1,13 @@
+# Python 3.13
+pandas==3.1.1
+numpy==2.5.5
+scikit-learn==1.9.1
+matplotlib==3.11.2
+seaborn==0.13.2
+xgboost==3.4.1
+lightgbm==4.7.0
+catboost==1.2.10
+python-calamine==0.11.0   # reads Data Dictionary.xls
+openpyxl==3.1.5
+ipykernel==7.4.0
+# TabPFN notebooks (09, 10) run on Google Colab with a GPU: pip install tabpfn==10.5.0

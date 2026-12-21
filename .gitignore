@@ -1,0 +1,18 @@
+# Kaggle data (download from Kaggle, do not redistribute)
+data/
+*.csv
+*.xls
+*.xlsx
+
+# Large / intermediate files
+*.zip
+outputs/
+catboost_info/
+
+# Local tool settings
+.claude/
+.obsidian/
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+Thumbs.db
